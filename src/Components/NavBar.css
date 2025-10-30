@@ -1,0 +1,60 @@
+/* CSS idasanzwe kandi itangaje */
+.nav {
+  background: linear-gradient(135deg, #0509fa, #7873f5); /* Gradient ikurura amaso */
+  padding: 30px 50px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  text-align: center;
+  font-family: 'Arial Rounded MT Bold', sans-serif;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Animation y'ibintu biri mu rwego rwa header */
+.nav h1 {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  animation: pulse 2s infinite;
+}
+
+/* Animation yihariye */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Style y'urutonde */
+.nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Style ya links */
+.nav ul li a {
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+/* Igihe uyikoreho click cyangwa hover */
+.nav ul li a:hover {
+  background: #fff;
+  color: #333;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Ibindi bishobora kuza byiyongera */

@@ -1,0 +1,19 @@
+{
+  "name": "rl_2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "lucky.js",
+  "scripts": {
+    "start": "nodemon  lucky.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "json": "^11.0.0",
+    "mysql2": "^3.15.2",
+    "nodemon": "^3.1.10"
+  }
+}
